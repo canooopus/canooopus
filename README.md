@@ -1,7 +1,7 @@
 <div align="center">
   <h1 align="center">Hi there, I'm Canooopus</h1>
   <p align="center">
-    <strong>Engineer & Designer based in Japan 🇯🇵</strong><br />
+    <strong>Engineer & Designer based in Japan</strong><br />
     Building web applications and digital tools independently.
   </p>
 
